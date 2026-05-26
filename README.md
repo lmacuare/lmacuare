@@ -31,5 +31,5 @@ sudo apt install apache2
 Mi objetivo es trabajar como desarollador o programador a grandes empresas
 
 ## 📫 Contacto
-- Email: manuel@example.com
+- Email: lmacuare@example.com
 - GitHub: https://github.com/tuusuario
